@@ -1,0 +1,63 @@
+===== ROUTE SENSE: FINAL RECOMMENDATION =====
+
+1. PROJECT SUMMARY
+The project analysed 120 synthetic delivery records.
+All 120 original entries were retained in the clean copy.
+84 completed deliveries were used for estimate accuracy.
+24 unfinished and 12 cancelled records were reported separately.
+
+2. MAIN FINDINGS
+Trips analysed: 84
+Average signed error: 3.26 minutes
+Average absolute error: 4.98 minutes
+Too little time: 59 trips
+Too much time: 22 trips
+Exact estimates: 3 trips
+
+3. COMPARISON
+                       group  trips_used  average_signed_error_minutes  average_absolute_error_minutes  too_little_time  too_much_time  exact_estimates
+All eligible completed trips          84                          3.26                            4.98               59             22                3
+               Dindigul Town          44                          2.82                            4.64               31             11                2
+            PSNA Campus Area          40                          3.75                            5.35               28             11                1
+                     Bicycle          42                          3.52                            5.19               32              9                1
+                     Scooter          42                          3.00                            4.76               27             13                2
+
+4. RECOMMENDATIONS
+KEEP DOING:
+- Record the first estimate at pickup.
+- Keep revised estimates as separate messages.
+- Preserve unfinished and cancelled deliveries.
+- Record actual pickup and arrival timestamps.
+
+CHANGE:
+- Consider allowing more time when quoting customers.
+- Consider the delivery area and delivery method.
+- Explain that an estimate is not a guaranteed arrival time.
+
+INVESTIGATE:
+- Higher errors in PSNA Campus Area.
+- Higher errors in bicycle deliveries.
+- Trips with large differences between estimates and actual times.
+- Unfinished deliveries using rider and customer evidence.
+
+5. ASSUMPTIONS AND EXCLUSIONS
+- Only completed trips with valid and consistent times were analysed.
+- Unfinished and cancelled trips were not used for accuracy averages.
+- Missing actual arrival times were not replaced with estimates.
+- The dataset contains synthetic records, not verified real-world journeys.
+- Findings describe this dataset and are not proof of future performance.
+
+6. TESTING
+- Changing the RS033 estimate changed the error and overall averages.
+- Converting minutes to equivalent seconds made no difference.
+- Adding an exact duplicate increased raw message count by one.
+- Removing the duplicate restored the original message count.
+
+7. FINAL ADVICE TO ASHA
+Asha should allow for the possibility that journeys take longer than her first estimates. She should consider area and delivery method, keep revised estimates traceable, and investigate large errors before changing her quoting rules.
+
+8. REPRODUCIBILITY
+The original dataset, cleaned dataset, decision log,
+accuracy records and Task 6 test copies are retained.
+RS033 can be checked across the original, clean and accuracy files.
+The Task 5 averages were successfully reproduced.

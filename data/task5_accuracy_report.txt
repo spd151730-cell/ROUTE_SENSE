@@ -1,0 +1,32 @@
+===== ROUTE SENSE TASK 5 REPORT =====
+Original records: 120
+Trips used in accuracy calculation: 84
+Records excluded from accuracy calculation: 36
+
+OVERALL ACCURACY
+-----------------
+Average signed error: 3.26 minutes
+Average absolute error: 4.98 minutes
+Allowed too little time: 59 trips
+Allowed too much time: 22 trips
+Exact estimates: 3 trips
+
+AREA AND DELIVERY METHOD COMPARISON
+------------------------------------
+                       group  trips_used  average_signed_error_minutes  average_absolute_error_minutes  too_little_time  too_much_time  exact_estimates
+All eligible completed trips          84                          3.26                            4.98               59             22                3
+               Dindigul Town          44                          2.82                            4.64               31             11                2
+            PSNA Campus Area          40                          3.75                            5.35               28             11                1
+                     Bicycle          42                          3.52                            5.19               32              9                1
+                     Scooter          42                          3.00                            4.76               27             13                2
+
+EXCLUDED RECORDS
+----------------
+exclusion_reason
+Unfinished: no actual completed journey time    24
+Cancelled: no completed journey time            12
+
+NOTE
+Positive signed error means the actual journey took longer than estimated. Negative signed error means the estimate allowed more time than the actual journey.
+Unfinished and cancelled trips are kept in the excluded file but are not used to calculate completed-trip estimate accuracy.
+Actual duration was checked against pickup and arrival timestamps. The original dataset was not modified.

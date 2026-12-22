@@ -1,0 +1,2 @@
+delivery_id,area,delivery_method,pickup_datetime,first_estimate_minutes,expected_arrival,actual_duration_minutes,actual_arrival,signed_error_minutes,absolute_error_minutes
+RS033,PSNA Campus Area,Scooter,2026-11-01 09:58:00,9,2026-11-01 10:07:00,7.0,2026-11-01 10:05:00,-2.0,2.0

@@ -1,0 +1,12 @@
+ROUTE SENSE - TASK 3 AUDIT REPORT
+=================================
+Total records inspected: 120
+Total concerns identified: 36
+
+CONCERNS BY CATEGORY:
+Missing information: 36
+
+IMPORTANT:
+A flagged record is not automatically an error.
+Verify the original evidence before correcting or removing it.
+The original dataset was not modified.

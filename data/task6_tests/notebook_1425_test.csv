@@ -1,0 +1,3 @@
+case,pickup_time,estimate_minutes,actual_arrival,actual_duration_minutes,signed_error_minutes,absolute_error_minutes
+Before change,2:05 pm,20,2:25 pm,20,0,0
+After change,2:05 pm,15,2:25 pm,20,5,5

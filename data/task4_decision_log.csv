@@ -1,0 +1,121 @@
+original_row_id,delivery_id,delivery_status,review_status,cleaning_decision,decision_reason,can_verify,evidence_needed,possible_duplicate
+OR001,RS033,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR002,RS016,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR003,RS093,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR004,RS048,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR005,RS006,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR006,RS013,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR007,RS043,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR008,RS120,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR009,RS100,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR010,RS081,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR011,RS027,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR012,RS010,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR013,RS040,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR014,RS015,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR015,RS012,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR016,RS057,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR017,RS096,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR018,RS110,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR019,RS071,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR020,RS022,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR021,RS014,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR022,RS042,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR023,RS098,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR024,RS105,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR025,RS030,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR026,RS017,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR027,RS114,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR028,RS062,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR029,RS113,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR030,RS074,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR031,RS009,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR032,RS091,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR033,RS103,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR034,RS063,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR035,RS102,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR036,RS116,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR037,RS052,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR038,RS067,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR039,RS064,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR040,RS028,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR041,RS104,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR042,RS075,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR043,RS049,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR044,RS083,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR045,RS026,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR046,RS070,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR047,RS068,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR048,RS090,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR049,RS031,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR050,RS032,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR051,RS111,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR052,RS101,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR053,RS038,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR054,RS047,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR055,RS037,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR056,RS076,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR057,RS050,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR058,RS034,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR059,RS065,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR060,RS046,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR061,RS045,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR062,RS021,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR063,RS060,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR064,RS099,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR065,RS119,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR066,RS053,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR067,RS092,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR068,RS118,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR069,RS004,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR070,RS002,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR071,RS084,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR072,RS039,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR073,RS018,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR074,RS035,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR075,RS086,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR076,RS088,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR077,RS005,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR078,RS117,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR079,RS108,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR080,RS041,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR081,RS079,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR082,RS036,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR083,RS023,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR084,RS073,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR085,RS094,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR086,RS059,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR087,RS019,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR088,RS058,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR089,RS007,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR090,RS011,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR091,RS025,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR092,RS069,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR093,RS055,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR094,RS008,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR095,RS078,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR096,RS082,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR097,RS066,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR098,RS001,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR099,RS044,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR100,RS061,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR101,RS072,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR102,RS029,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR103,RS003,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR104,RS080,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR105,RS097,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR106,RS106,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR107,RS077,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR108,RS115,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR109,RS054,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False
+OR110,RS095,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR111,RS107,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR112,RS024,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR113,RS112,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR114,RS020,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR115,RS085,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR116,RS056,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR117,RS051,Completed,Verified from available data,KEEP,Completed journey has valid pickup and arrival timestamps and a non-negative duration.,Yes,Retain original delivery record,False
+OR118,RS089,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR119,RS109,Cancelled,Cancelled,KEEP,Cancelled delivery retained for reporting.,Yes,Cancellation record and reason,False
+OR120,RS087,Unfinished,Unfinished,KEEP,Parcel has not completed its journey. Missing arrival time is expected.,Partially,Latest rider GPS update and delivery confirmation,False

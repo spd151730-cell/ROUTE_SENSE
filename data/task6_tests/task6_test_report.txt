@@ -1,0 +1,36 @@
+===== ROUTE SENSE TASK 6 REPORT =====
+
+BASELINE TASK 5 RESULTS
+Trips: 84
+Average signed error: 3.26 minutes
+Average absolute error: 4.98 minutes
+
+TEST 1: CHANGED ESTIMATE FOR RS033
+Original estimate: 9.0 minutes
+Changed estimate: 15 minutes
+Actual duration: 7.0 minutes
+Signed error before: -2.0 minutes
+Signed error after: -8.0 minutes
+Results after change: {'trips': 84, 'average_signed_error': np.float64(3.19), 'average_absolute_error': np.float64(5.05)}
+
+NOTEBOOK EXAMPLE: ARRIVAL AT 2:25 PM
+Assumption for this illustration: pickup was at 2:05 pm.
+With a 20-minute estimate, signed error is 0 minutes.
+With a 15-minute estimate, signed error is +5 minutes.
+The actual arrival remains fixed at 2:25 pm.
+
+TEST 2: MINUTES TO SECONDS
+Original value: 4.0 minutes
+Converted value: 240.0 seconds
+Converted back: 4.0 minutes
+Same value after conversion: True
+
+TEST 3: EXACT DUPLICATE MESSAGE
+Original message rows: 121
+Rows after adding duplicate: 122
+Rows after removing exact duplicates: 121
+The duplicate increases the raw row count but not the unique message count.
+
+CONCLUSION
+Changing a real estimate can change the accuracy results. Changing minutes to equivalent seconds should not change the result. An exact duplicate should not affect analysis when duplicates are identified and removed before counting messages.
+All tests used separate copies. Original project datasets were not modified.
